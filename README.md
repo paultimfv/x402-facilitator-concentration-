@@ -1,4 +1,6 @@
 # x402-facilitator-concentration-
+*NOTE - THIS DATA IS NOT UP TO DATE AND WAS LATER RE-UPLOADED BY ARTEMIS WITH CORRECTED NUMBERS
+
 Statistical analysis of x402's facilitator dynamics, covering market concentration, ecosystem health, and organic vs. synthetic activity detection.
 
 x402 enables HTPP-native micropayments. Facilitators are the intermediary services that process these payments. As the protocol evolved from a single facilitator (Coinbase) to 19+, three questions matter:
